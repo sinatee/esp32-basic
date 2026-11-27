@@ -2,4 +2,3 @@ build/
 sdkconfig
 sdkconfig.old
 .vscode/
-podman.sh
